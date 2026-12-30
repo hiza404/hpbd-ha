@@ -36,11 +36,12 @@
         ],
       },
       letter: {
-        title: "Gửi Thân Hà,",
+        title: "Gửi Hà,",
         body:
-          "Chúc mừng sinh nhật Thân Hà! Mong rằng mỗi khoảnh khắc trong tuổi mới của bạn sẽ luôn rực rỡ, bình an và tràn ngập tiếng cười.\n\n" +
-          "Chúc bạn luôn xinh đẹp, hạnh phúc, vững bước trên mọi hành trình và đạt được mọi ước mơ của mình!",
-        signature: "Thương mến.",
+          "Chúc mừng sinh nhật mày 💝\n\n" +
+          "Chúc cho mọi điều tốt đẹp và may mắn nhất trên đời sẽ đến với mày. Mong rằng mỗi ngày trôi qua đều là một ngày ngập tràn niềm vui và hạnh phúc. Hy vọng trên chặng đường phía trước, mày sẽ luôn vững vàng, kiên định với những lựa chọn của riêng mình và dù đi đến đâu cũng gặp thật nhiều thuận lợi, may mắn.\n\n" +
+          "Tuổi mới thật bình an, luôn rực rỡ, hạnh phúc và tỏa sáng theo cách riêng của mình nhé! ✨",
+        signature: "",
       },
       finalGift: {
         enabled: true,
